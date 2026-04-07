@@ -136,7 +136,7 @@ void menu()
 			system("CLS");
 			cout <<"\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
 			cout<<"Prsesented By:\n";
-			cout<<"Hamza Malik (22-CS-86)"<<endl;
+			cout<<"Muhammad Umar (24-CS-109)"<<endl;
 
 			cout <<"::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
 			break;
@@ -516,7 +516,7 @@ int main()
 	system("CLS");
 	
 	cout<<"\n:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::"<<endl;
-	cout << "\t     WELCOME TO maya.wings AIRLINE RESERVATION SYSTEM \n";
+	cout << "\t     WELCOME TO AEROHUB RESERVATION SYSTEM \n";
 	cout<<":::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::"<<endl;
 	cout<<" ..................... MENU OPTIONS .............................\n"<<endl;
 	
